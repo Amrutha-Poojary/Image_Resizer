@@ -19,5 +19,14 @@ Processes files in batch.
 
 📂 Desktop
  ├── 📂 input_images      # Folder containing original images
+
  ├── 📂 output_images     # Folder where resized images will be saved
+
  └── image_resizer.py     # The Python script
+
+
+## Result :
+
+All images will be resized to 300×300 pixels.
+
+All images will be saved in JPEG format in the output folder.
