@@ -14,3 +14,10 @@ Convert images to a new format (e.g., JPEG → PNG).
 Automatically creates an output folder if it doesn’t exist.
 
 Processes files in batch.
+
+## Folder Structure
+
+📂 Desktop
+ ├── 📂 input_images      # Folder containing original images
+ ├── 📂 output_images     # Folder where resized images will be saved
+ └── image_resizer.py     # The Python script
